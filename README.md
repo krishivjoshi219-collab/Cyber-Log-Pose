@@ -89,10 +89,10 @@ important: **ESP32-C3 GPIO is 3.3V ONLY**. no 5v signal jumpscare pls.
 latest BOM is around:
 
 ```txt
-₹2869 / about $32.63
+₹2272 / about $25.84
 ```
 
-that includes pcb at ₹949 and 3d print reserve for around 15g print weight. it is TIGHT but still under my $33 target.
+that includes pcb at ₹949 and 3d print reserve ($0.76 for 15.1g PLA at $0.05/g + $2 shipping = $2.76). well under my $33 target.
 
 ---
 
