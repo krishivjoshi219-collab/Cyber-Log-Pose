@@ -53,7 +53,7 @@ schematic / pcb / cad chaos from the Half-Life journal:
 ├── firmware/
 │   ├── main.py
 │   └── README.md
-└── production/             <- gerbers will go here when i export final fab files
+└── production/             <- exported Gerber + drill fab files and Cyber Log Pose.zip
 ```
 
 ---
