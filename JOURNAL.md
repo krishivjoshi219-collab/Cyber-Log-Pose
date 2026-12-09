@@ -25,8 +25,8 @@
 
 yooooooooooooooooooooooooo!!!!!! Hack club reviewers !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 (pls don't mind my chaotic and same use of !!!! and uh chaos everywhere cuz that's just how i write)
-so this is what happened in this uh session
-so then basically THIS WAS A THE EEASIEST !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!project !!!!!!! (or little bit difficult then staribe or something idk)
+so this is what happened in this uh session 
+so then basically THIS WAS A THE EEASIEST !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!project !!!!!!! (or little bit difficult then staribe or something idk) 
 so then bacially most of the time of mine went in finalizing the idea !!! what to build first of all i was thinking of the that uh a smart watch !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! but then i had the school exams etc :c and i wanted to enjoy a few days of holiday yk it's Diwili right now so i decided on  a simple tier 1 project so like basically rhe idea is the MISCHEAIF like just imagine you are in a cafe or in school and teacher the like uh they opeates it and the this cyber log pose stores that code then you can openate it at the uh using the 5 way swtich !!!!
 
 ![Screenshot from 2026-11-06 17-39-56](https://halflife.hackclub-assets.com/sessions/juuCZTVxWjBD33E1UrFKdMsSuU9pEnCH/df7db3103258ecb2bd9ccfab8b26fbece06e1136ec3ca0f241002328a3fdc2eb.png)
@@ -82,9 +82,9 @@ my mouses rotatory encoder is dead :C !!!!!! so i cannot write between the imgae
 
 **4h**
 
-yoooooooooooooooooooo hack club reviewers !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-this is my entrey for the 2nd for the 3d modeling little but frimware and uh README !!!
-so basically here i spend like 2.5 to 3 h for the uh !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 3d modleing and some 1.5-1 on reels frimware and README yeah frimware is barebone so i am gonna write it in the uild week !!!!!!!!!!!!!!!!!!!!!!
+yoooooooooooooooooooo hack club reviewers !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+this is my entrey for the 2nd for the 3d modeling little but frimware and uh README !!! 
+so basically here i spend like 2.5 to 3 h for the uh !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 3d modleing and some 1.5-1 on reels frimware and README yeah frimware is barebone so i am gonna write it in the uild week !!!!!!!!!!!!!!!!!!!!!! 
 so here in the onshpae i just uh exported the .step of my PCB and then used the U project tool to extrude everything etc while i am experencie in the onshape now it still feels HARD !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ![Screenshot from 2026-11-08 13-54-21](https://halflife.hackclub-assets.com/sessions/juuCZTVxWjBD33E1UrFKdMsSuU9pEnCH/3f4a99f3c072efa7bee288cdcdc40804d34bc3fe2ff0fe6e7ca8e4fcb54af325.png)
