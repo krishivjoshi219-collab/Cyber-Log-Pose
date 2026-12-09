@@ -47,12 +47,21 @@ schematic / pcb / cad chaos from the Half-Life journal:
 │   └── Cyber Log Pose.step
 ├── CAD/
 │   ├── Cyber Log Pose - Base - Charger U Cutout.stl
+│   ├── Cyber Log Pose - Base.step
+│   ├── Cyber Log Pose - Top.step
 │   └── Cyber Log Pose - Top.stl
 ├── firmware/
 │   ├── main.py
 │   └── README.md
 └── production/             <- gerbers will go here when i export final fab files
 ```
+
+---
+
+## cad / onshape
+
+- Onshape document: [Cyber Log Pose Onshape CAD](https://cad.onshape.com/documents/5192fac21bc4db249d47cc72/w/40519d692b24769d4469d47e/e/1500f1b99e2dcb5f9305787a?renderMode=0&uiState=6b1956a776bbf4a5e683ff82)
+- Editable STEP files in `CAD/`: `Cyber Log Pose - Top.step` and `Cyber Log Pose - Base.step`
 
 ---
 
@@ -92,7 +101,7 @@ that includes pcb at ₹949 and 3d print reserve for around 15g print weight. it
 - schematic done
 - pcb routed
 - DRC = 0 errors
-- case STL exported
+- case STL and STEP files exported (plus Onshape document linked)
 - charger cutout added to base
 - barebones firmware added
 - build week me still has to write the real IR decode/replay firmware
