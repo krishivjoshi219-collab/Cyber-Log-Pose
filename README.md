@@ -89,10 +89,10 @@ important: **ESP32-C3 GPIO is 3.3V ONLY**. no 5v signal jumpscare pls.
 latest BOM is around:
 
 ```txt
-₹2272 / about $25.84
+₹2593 / about $28.86
 ```
 
-that includes pcb at ₹949 and 3d print reserve ($0.76 for 15.1g PLA at $0.05/g + $2 shipping = $2.76). well under my $33 target.
+that includes LionCircuits PCB subtotal at ₹1270 (~$13.80 at ₹92/USD) and 3d print reserve ($0.76 for 15.1g PLA at $0.05/g + $2 shipping = $2.76). well under my $33 target.
 
 ---
 
